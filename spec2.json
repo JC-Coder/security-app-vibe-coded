@@ -1,0 +1,195 @@
+{
+    "project": "Interactive 3D Globe Web App - Enhanced Features (V2)",
+    "goal": "Enhance the existing 3D Globe application with user geolocation, avatar-based markers, proximity-aware popups, and distance calculations to create a more personalized and location-aware experience.",
+    "requirements": {
+        "1_user_geolocation": {
+            "description": "Detect and use the current user's location as the starting camera position",
+            "features": [
+                "use browser Geolocation API to get user's current position",
+                "if geolocation is denied or unavailable, use Lagos, Nigeria as default",
+                "fly camera to user's location on app load",
+                "display user's current location marker on the globe"
+            ],
+            "default_location": {
+                "id": "ng2",
+                "name": "Lagos",
+                "lat": 6.4541,
+                "lng": 3.3947,
+                "type": "city",
+                "description": "Largest city and economic hub of Nigeria"
+            },
+            "implementation": {
+                "method": "navigator.geolocation.getCurrentPosition()",
+                "fallback": "Lagos coordinates",
+                "camera_altitude": 5000000
+            }
+        },
+        "2_user_location_marker": {
+            "description": "Display the user's current location on the map",
+            "marker_style": {
+                "type": "custom pin or icon",
+                "color": "#0066FF",
+                "size": 12,
+                "label": "You are here"
+            },
+            "features": [
+                "distinct marker showing user's current position",
+                "different visual style from people markers",
+                "always visible (not clustered)",
+                "shows 'Your Location' when clicked"
+            ]
+        },
+        "3_avatar_markers": {
+            "description": "Replace people markers with random avatar images",
+            "avatar_library": "DiceBear Avatars or similar",
+            "implementation": {
+                "library_options": [
+                    "DiceBear Avatars API (https://dicebear.com)",
+                    "UI Avatars (https://ui-avatars.com)",
+                    "Boring Avatars (https://boringavatars.com)"
+                ],
+                "recommended": "DiceBear Avatars",
+                "avatar_styles": [
+                    "avataaars",
+                    "bottts",
+                    "personas",
+                    "initials"
+                ],
+                "generation": "generate unique avatar URL based on user ID or seed"
+            },
+            "marker_display": {
+                "type": "billboard with avatar image",
+                "size": 32,
+                "shape": "circular",
+                "border": "2px based on status color",
+                "status_indicator": "colored ring around avatar"
+            },
+            "features": [
+                "each person marker displays a unique avatar",
+                "avatars are generated deterministically from user ID",
+                "status indicated by colored border (green=active, red=inactive)",
+                "no names displayed on markers (privacy)"
+            ],
+            "data_privacy": {
+                "note": "Do not display user names on markers",
+                "reason": "Original data source does not provide names publicly",
+                "display_names_only_in": "popup/info panel after click"
+            }
+        },
+        "4_proximity_popup": {
+            "description": "Show info popup near the clicked marker instead of side panel",
+            "popup_style": {
+                "type": "floating popup/tooltip",
+                "position": "near the clicked marker",
+                "offset": "above or beside marker (not overlapping)",
+                "background": "rgba(255, 255, 255, 0.95)",
+                "border_radius": "8px",
+                "box_shadow": "0 4px 12px rgba(0,0,0,0.3)",
+                "max_width": "300px"
+            },
+            "popup_content": {
+                "displays": [
+                    "avatar image (larger version)",
+                    "name",
+                    "role",
+                    "status (with color indicator)",
+                    "distance from user's location",
+                    "coordinates (lat, lng)",
+                    "metadata/notes"
+                ],
+                "close_button": true,
+                "animation": "fade in/slide up"
+            },
+            "features": [
+                "popup appears near the marker when clicked",
+                "replaces the side InfoPanel component",
+                "automatically positions to avoid going off-screen",
+                "click outside or close button to dismiss",
+                "only one popup visible at a time"
+            ]
+        },
+        "5_distance_calculation": {
+            "description": "Calculate and display distance from user's location to clicked person",
+            "calculation": {
+                "method": "Haversine formula for great-circle distance",
+                "units": "kilometers (with miles as optional)",
+                "precision": "1 decimal place"
+            },
+            "display": {
+                "location": "in the popup/info panel",
+                "format": "X.X km away",
+                "alternative_format": "X.X km (Y.Y miles)",
+                "icon": "distance/location icon"
+            },
+            "features": [
+                "calculate distance when marker is clicked",
+                "display distance prominently in popup",
+                "update if user location changes",
+                "show 'N/A' if user location unavailable"
+            ],
+            "implementation": {
+                "library": "Cesium.Cartesian3.distance() or custom Haversine",
+                "formula": "Haversine formula for spherical distance",
+                "earth_radius": 6371
+            }
+        },
+        "6_ui_updates": {
+            "description": "UI changes to accommodate new features",
+            "changes": [
+                "remove side InfoPanel component",
+                "add MarkerPopup component (floating near marker)",
+                "add UserLocationMarker component",
+                "update Globe component to handle user location",
+                "add distance calculation utility function"
+            ],
+            "components_to_modify": [
+                "/src/components/Globe.jsx",
+                "/src/App.jsx"
+            ],
+            "components_to_create": [
+                "/src/components/MarkerPopup.jsx",
+                "/src/components/UserLocationMarker.jsx",
+                "/src/utils/distance.js"
+            ],
+            "components_to_remove": [
+                "/src/components/InfoPanel.jsx"
+            ]
+        },
+        "7_tech_stack_additions": {
+            "frontend": {
+                "avatar_library": "DiceBear Avatars API",
+                "geolocation": "Browser Geolocation API",
+                "distance_calculation": "Haversine formula or Cesium utilities"
+            },
+            "new_dependencies": [
+                "@dicebear/core (optional, if using npm package)",
+                "@dicebear/collection (optional)"
+            ]
+        }
+    },
+    "development_phases": [
+        "Phase 1: Implement user geolocation and default to Lagos",
+        "Phase 2: Add user location marker on the globe",
+        "Phase 3: Replace people markers with avatar images",
+        "Phase 4: Create MarkerPopup component (replace InfoPanel)",
+        "Phase 5: Implement distance calculation utility",
+        "Phase 6: Integrate distance display in popup",
+        "Phase 7: Remove names from marker display (privacy)",
+        "Phase 8: Test and refine popup positioning"
+    ],
+    "expected_output": [
+        "App starts at user's location (or Lagos if unavailable)",
+        "User's location is marked on the globe",
+        "People markers show avatars instead of colored dots",
+        "Clicking a person shows popup near the marker",
+        "Popup displays distance from user to person",
+        "No names visible on markers (only in popup)",
+        "Smooth user experience with proximity awareness"
+    ],
+    "data_changes": {
+        "people.json": {
+            "note": "No changes needed to data structure",
+            "privacy": "Names exist in data but not displayed on markers"
+        }
+    }
+}

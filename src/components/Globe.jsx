@@ -1,10 +1,23 @@
 import React, { useEffect } from "react";
 import { Viewer, Entity, CustomDataSource } from "resium";
 import { Cartesian3, Color } from "cesium";
+import UserLocationMarker from "./UserLocationMarker";
 import locations from "../data/locations.json";
 import people from "../data/people.json";
 
-const Globe = ({ onSelect, searchTarget, viewerRef }) => {
+const Globe = ({ onSelect, searchTarget, userLocation, viewerRef }) => {
+    // Fly to user location when it's available
+    useEffect(() => {
+        if (userLocation && viewerRef.current && viewerRef.current.cesiumElement) {
+            const viewer = viewerRef.current.cesiumElement;
+            viewer.camera.flyTo({
+                destination: Cartesian3.fromDegrees(userLocation.lng, userLocation.lat, 5000000),
+                duration: 3
+            });
+        }
+    }, [userLocation, viewerRef]);
+
+    // Fly to search target
     useEffect(() => {
         if (searchTarget && viewerRef.current && viewerRef.current.cesiumElement) {
             const viewer = viewerRef.current.cesiumElement;
@@ -18,12 +31,19 @@ const Globe = ({ onSelect, searchTarget, viewerRef }) => {
     const getStatusColor = (status) => {
         switch (status) {
             case 'active':
-                return Color.fromCssColorString('#00FF00');
+                return '#00FF00';
             case 'inactive':
-                return Color.fromCssColorString('#FF0000');
+                return '#FF0000';
             default:
-                return Color.fromCssColorString('#FFFF00');
+                return '#FFFF00';
         }
+    };
+
+    // Generate avatar URL using DiceBear Avatars API
+    const getAvatarUrl = (personId, status) => {
+        const style = 'avataaars'; // Can be: avataaars, bottts, personas, initials
+        const borderColor = getStatusColor(status).replace('#', '');
+        return `https://api.dicebear.com/7.x/${style}/svg?seed=${personId}&backgroundColor=${borderColor}`;
     };
 
     const handleDataSourceLoad = (dataSource) => {
@@ -37,6 +57,9 @@ const Globe = ({ onSelect, searchTarget, viewerRef }) => {
 
     return (
         <Viewer full ref={viewerRef}>
+            {/* User location marker */}
+            <UserLocationMarker location={userLocation} />
+
             {/* Static location markers */}
             {locations.map((loc) => (
                 <Entity
@@ -49,7 +72,7 @@ const Globe = ({ onSelect, searchTarget, viewerRef }) => {
                 />
             ))}
 
-            {/* People markers with clustering */}
+            {/* People markers with avatars and clustering */}
             <CustomDataSource
                 name="people"
                 onLoad={handleDataSourceLoad}
@@ -59,12 +82,20 @@ const Globe = ({ onSelect, searchTarget, viewerRef }) => {
                         key={person.id}
                         name={person.name}
                         position={Cartesian3.fromDegrees(person.lng, person.lat)}
-                        point={{
-                            pixelSize: 8,
-                            color: getStatusColor(person.status)
+                        billboard={{
+                            image: getAvatarUrl(person.id, person.status),
+                            width: 32,
+                            height: 32,
+                            verticalOrigin: 1, // BOTTOM
+                            scaleByDistance: {
+                                near: 1000,
+                                nearValue: 1.5,
+                                far: 10000000,
+                                farValue: 0.5
+                            }
                         }}
                         description={`${person.role} - ${person.status}`}
-                        onClick={() => onSelect(person)}
+                        onClick={() => onSelect({ ...person, userLocation })}
                     />
                 ))}
             </CustomDataSource>
