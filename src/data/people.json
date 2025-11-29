@@ -1,0 +1,456 @@
+[
+  {
+    "id": "person_001",
+    "name": "Emeka Okafor",
+    "lat": 6.5244,
+    "lng": 3.3792,
+    "status": "active",
+    "role": "engineer",
+    "metadata": { "notes": "Based in Lagos" }
+  },
+  {
+    "id": "person_002",
+    "name": "Aisha Bello",
+    "lat": 9.072264,
+    "lng": 7.491302,
+    "status": "active",
+    "role": "designer",
+    "metadata": { "notes": "UI/UX" }
+  },
+  {
+    "id": "person_003",
+    "name": "Tunde Adeyemi",
+    "lat": 7.3775,
+    "lng": 3.9470,
+    "status": "inactive",
+    "role": "manager",
+    "metadata": { "notes": "Project coordinator" }
+  },
+  {
+    "id": "person_004",
+    "name": "Fatima Yusuf",
+    "lat": 11.8333,
+    "lng": 13.1500,
+    "status": "active",
+    "role": "developer",
+    "metadata": { "notes": "Backend specialist" }
+  },
+  {
+    "id": "person_005",
+    "name": "David Nwosu",
+    "lat": 4.8156,
+    "lng": 7.0498,
+    "status": "active",
+    "role": "analyst",
+    "metadata": { "notes": "Data expert" }
+  },
+  {
+    "id": "person_006",
+    "name": "Janet Obi",
+    "lat": 6.3392,
+    "lng": 5.6174,
+    "status": "active",
+    "role": "product_manager",
+    "metadata": { "notes": "Edo-based" }
+  },
+  {
+    "id": "person_007",
+    "name": "Sani Garba",
+    "lat": 12.0000,
+    "lng": 8.5167,
+    "status": "active",
+    "role": "sysadmin",
+    "metadata": { "notes": "Kano operations" }
+  },
+  {
+    "id": "person_008",
+    "name": "Chidera Nwachukwu",
+    "lat": 5.5320,
+    "lng": 7.4860,
+    "status": "inactive",
+    "role": "hr",
+    "metadata": { "notes": "Abia region" }
+  },
+  {
+    "id": "person_009",
+    "name": "Ibrahim Musa",
+    "lat": 10.3157,
+    "lng": 9.8442,
+    "status": "active",
+    "role": "security",
+    "metadata": { "notes": "Ops security" }
+  },
+  {
+    "id": "person_010",
+    "name": "Blessing Etim",
+    "lat": 4.9517,
+    "lng": 8.3220,
+    "status": "active",
+    "role": "designer",
+    "metadata": { "notes": "Cross River" }
+  },
+
+  {
+    "id": "person_011",
+    "name": "Samuel Ogun",
+    "lat": 7.1475,
+    "lng": 3.3619,
+    "status": "active",
+    "role": "developer",
+    "metadata": { "notes": "Ogun State" }
+  },
+  {
+    "id": "person_012",
+    "name": "Hauwa Barde",
+    "lat": 12.4820,
+    "lng": 4.5160,
+    "status": "active",
+    "role": "engineer",
+    "metadata": { "notes": "Sokoto axis" }
+  },
+  {
+    "id": "person_013",
+    "name": "Victor Udo",
+    "lat": 5.0510,
+    "lng": 7.9240,
+    "status": "inactive",
+    "role": "support",
+    "metadata": { "notes":": Akwa Ibom" }
+  },
+  {
+    "id": "person_014",
+    "name": "Rahmat Kabir",
+    "lat": 12.9290,
+    "lng": 7.6170,
+    "status": "active",
+    "role": "qa",
+    "metadata": { "notes": "Katsina QA" }
+  },
+  {
+    "id": "person_015",
+    "name": "Collins Oti",
+    "lat": 6.1975,
+    "lng": 6.7295,
+    "status": "active",
+    "role": "analyst",
+    "metadata": { "notes": "Delta region" }
+  },
+  {
+    "id": "person_016",
+    "name": "Ruth Ibrahim",
+    "lat": 9.9285,
+    "lng": 8.8921,
+    "status": "active",
+    "role": "engineer",
+    "metadata": { "notes": "Jos tech" }
+  },
+  {
+    "id": "person_017",
+    "name": "Kelvin Obinna",
+    "lat": 6.2080,
+    "lng": 7.0670,
+    "status": "inactive",
+    "role": "content_creator",
+    "metadata": { "notes": "Anambra" }
+  },
+  {
+    "id": "person_018",
+    "name": "Maryam Idris",
+    "lat": 11.7470,
+    "lng": 9.3390,
+    "status": "active",
+    "role": "product_manager",
+    "metadata": { "notes": "Jigawa" }
+  },
+  {
+    "id": "person_019",
+    "name": "Chibuzo Eze",
+    "lat": 7.7330,
+    "lng": 8.5330,
+    "status": "active",
+    "role": "developer",
+    "metadata": { "notes": "Benue" }
+  },
+  {
+    "id": "person_020",
+    "name": "Ahmed Sule",
+    "lat": 8.4960,
+    "lng": 8.5200,
+    "status": "active",
+    "role": "engineer",
+    "metadata": { "notes": "Nasarawa" }
+  },
+
+  {
+    "id": "person_021",
+    "name": "Zainab Wada",
+    "lat": 9.6170,
+    "lng": 6.5570,
+    "status": "active",
+    "role": "frontend_dev",
+    "metadata": { "notes": "Niger State" }
+  },
+  {
+    "id": "person_022",
+    "name": "Oluwatobi Idowu",
+    "lat": 7.2508,
+    "lng": 5.2103,
+    "status": "inactive",
+    "role": "designer",
+    "metadata": { "notes": "Ondo State" }
+  },
+  {
+    "id": "person_023",
+    "name": "Simeon Olorunfemi",
+    "lat": 7.7969,
+    "lng": 4.5418,
+    "status": "active",
+    "role": "analyst",
+    "metadata": { "notes": "Osun State" }
+  },
+  {
+    "id": "person_024",
+    "name": "Hadiza Ali",
+    "lat": 10.5105,
+    "lng": 7.4165,
+    "status": "active",
+    "role": "scrum_master",
+    "metadata": { "notes": "Kaduna" }
+  },
+  {
+    "id": "person_025",
+    "name": "Glory Ukanwa",
+    "lat": 5.8904,
+    "lng": 7.7080,
+    "status": "active",
+    "role": "community_manager",
+    "metadata": { "notes": "Imo State" }
+  },
+  {
+    "id": "person_026",
+    "name": "Musa Idris",
+    "lat": 11.4300,
+    "lng": 4.2000,
+    "status": "active",
+    "role": "engineer",
+    "metadata": { "notes": "Kebbi State" }
+  },
+  {
+    "id": "person_027",
+    "name": "Ngozi Umeh",
+    "lat": 6.1580,
+    "lng": 6.7680,
+    "status": "active",
+    "role": "designer",
+    "metadata": { "notes": "Asaba region" }
+  },
+  {
+    "id": "person_028",
+    "name": "Adamu Shehu",
+    "lat": 12.1620,
+    "lng": 6.6660,
+    "status": "inactive",
+    "role": "security",
+    "metadata": { "notes": "Zamfara" }
+  },
+  {
+    "id": "person_029",
+    "name": "Ifeanyi Chukwu",
+    "lat": 5.9300,
+    "lng": 7.2560,
+    "status": "active",
+    "role": "developer",
+    "metadata": { "notes": "Enugu" }
+  },
+  {
+    "id": "person_030",
+    "name": "Mary James",
+    "lat": 5.0280,
+    "lng": 7.9890,
+    "status": "active",
+    "role": "support",
+    "metadata": { "notes": "Akwa Ibom South" }
+  },
+
+  {
+    "id": "person_031",
+    "name": "Ibrahim Adamu",
+    "lat": 12.0000,
+    "lng": 6.9200,
+    "status": "inactive",
+    "role": "data_engineer",
+    "metadata": { "notes": "Northern cluster" }
+  },
+  {
+    "id": "person_032",
+    "name": "Stephanie Ojo",
+    "lat": 6.4531,
+    "lng": 3.3958,
+    "status": "active",
+    "role": "designer",
+    "metadata": { "notes": "Lekki" }
+  },
+  {
+    "id": "person_033",
+    "name": "Yusuf Ibrahim",
+    "lat": 10.4980,
+    "lng": 9.7870,
+    "status": "active",
+    "role": "engineer",
+    "metadata": { "notes": "Plateau outskirts" }
+  },
+  {
+    "id": "person_034",
+    "name": "Adaeze Okeke",
+    "lat": 6.1400,
+    "lng": 6.7800,
+    "status": "active",
+    "role": "writer",
+    "metadata": { "notes": "Delta/Anambra border" }
+  },
+  {
+    "id": "person_035",
+    "name": "Bimbo Awolowo",
+    "lat": 7.1500,
+    "lng": 4.2500,
+    "status": "active",
+    "role": "marketer",
+    "metadata": { "notes": "Ekiti State" }
+  },
+  {
+    "id": "person_036",
+    "name": "Kudirat Lawal",
+    "lat": 8.5000,
+    "lng": 4.5500,
+    "status": "active",
+    "role": "admin",
+    "metadata": { "notes": "Ilorin admin" }
+  },
+  {
+    "id": "person_037",
+    "name": "John Udoh",
+    "lat": 4.9400,
+    "lng": 8.2400,
+    "status": "inactive",
+    "role": "designer",
+    "metadata": { "notes": "Calabar" }
+  },
+  {
+    "id": "person_038",
+    "name": "Zara Yusuf",
+    "lat": 12.3500,
+    "lng": 10.5100,
+    "status": "active",
+    "role": "devops",
+    "metadata": { "notes": "Bauchi axis" }
+  },
+  {
+    "id": "person_039",
+    "name": "Chiamaka Obi",
+    "lat": 5.8900,
+    "lng": 7.0400,
+    "status": "active",
+    "role": "engineer",
+    "metadata": { "notes": "Owerri" }
+  },
+  {
+    "id": "person_040",
+    "name": "Abdulrahman Isa",
+    "lat": 10.2700,
+    "lng": 13.2700,
+    "status": "active",
+    "role": "support",
+    "metadata": { "notes": "Borno outskirts" }
+  },
+
+  {
+    "id": "person_041",
+    "name": "Chisom Eke",
+    "lat": 6.4500,
+    "lng": 3.4000,
+    "status": "active",
+    "role": "developer",
+    "metadata": { "notes": "Yaba tech hub" }
+  },
+  {
+    "id": "person_042",
+    "name": "Olamide Peters",
+    "lat": 7.8700,
+    "lng": 4.6500,
+    "status": "inactive",
+    "role": "tester",
+    "metadata": { "notes": "Osun testing" }
+  },
+  {
+    "id": "person_043",
+    "name": "Hadiza Shagari",
+    "lat": 11.6610,
+    "lng": 4.0930,
+    "status": "active",
+    "role": "designer",
+    "metadata": { "notes": "Sokoto outskirts" }
+  },
+  {
+    "id": "person_044",
+    "name": "Stanley Ogbonna",
+    "lat": 5.5200,
+    "lng": 7.4800,
+    "status": "active",
+    "role": "mobile_dev",
+    "metadata": { "notes": "South-East cluster" }
+  },
+  {
+    "id": "person_045",
+    "name": "Bashir Danladi",
+    "lat": 9.2000,
+    "lng": 12.4800,
+    "status": "inactive",
+    "role": "sales",
+    "metadata": { "notes": "Taraba region" }
+  },
+  {
+    "id": "person_046",
+    "name": "Queen Effiong",
+    "lat": 4.9400,
+    "lng": 8.3300,
+    "status": "active",
+    "role": "frontend_dev",
+    "metadata": { "notes": "Calabar north" }
+  },
+  {
+    "id": "person_047",
+    "name": "Ismail Bello",
+    "lat": 12.1400,
+    "lng": 6.2200,
+    "status": "active",
+    "role": "backend_dev",
+    "metadata": { "notes": "Zamfara/KT border" }
+  },
+  {
+    "id": "person_048",
+    "name": "Rita Chukwu",
+    "lat": 5.0300,
+    "lng": 7.9900,
+    "status": "active",
+    "role": "researcher",
+    "metadata": { "notes": "Uyo outskirts" }
+  },
+  {
+    "id": "person_049",
+    "name": "Ifeanyi Opara",
+    "lat": 6.8000,
+    "lng": 7.3500,
+    "status": "inactive",
+    "role": "pm",
+    "metadata": { "notes": "Nsukka" }
+  },
+  {
+    "id": "person_050",
+    "name": "Mariam Tijani",
+    "lat": 9.0700,
+    "lng": 7.4800,
+    "status": "active",
+    "role": "developer",
+    "metadata": { "notes": "FCT Abuja" }
+  }
+]

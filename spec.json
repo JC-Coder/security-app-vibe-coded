@@ -1,0 +1,162 @@
+{
+  "project": "Interactive Realistic 3D Globe Web App (MVP)",
+
+  "goal": "Build a web application featuring a photorealistic, interactive 3D Earth. Users can rotate/zoom the globe, click fixed static markers to view detailed information, and view public 'people markers', with clustering enabled to avoid clutter. All markers are read-only for now.",
+
+  "requirements": {
+    "1_globe": {
+      "engine": "CesiumJS",
+      "visual": "photorealistic satellite imagery with terrain",
+      "features": [
+        "3D Earth model",
+        "smooth camera orbit, zoom, and pan",
+        "high-performance rendering",
+        "supports marker clustering"
+      ]
+    },
+
+    "2_markers_static_locations": {
+      "data_source": "local JSON file (locations.json)",
+      "marker_type": "Cesium Entities",
+      "fields_per_marker": ["id", "name", "lat", "lng", "type", "description"],
+      "features": [
+        "display static markers on globe",
+        "each marker is clickable",
+        "click opens an info panel",
+        "panel displays location details"
+      ]
+    },
+
+    "3_people_markers": {
+      "data_source": "local JSON file (people.json)",
+      "public_visibility": true,
+      "fields_per_person": [
+        "id",
+        "name",
+        "lat",
+        "lng",
+        "status",
+        "role",
+        "metadata"
+      ],
+      "visual_style": {
+        "active_color": "#00FF00",
+        "inactive_color": "#FF0000",
+        "size": 8
+      },
+      "features": [
+        "display people markers on the globe",
+        "enable Cesium clustering to prevent clutter",
+        "clicking a point opens person information"
+      ]
+    },
+
+    "4_clustering": {
+      "enabled": true,
+      "settings": {
+        "pixelRange": 50,
+        "minimumClusterSize": 5
+      },
+      "behavior": [
+        "zoomed out: markers cluster",
+        "zoomed in: clusters split into individual markers"
+      ]
+    },
+
+    "5_ui": {
+      "layout": "globe centered full-screen",
+      "panel": {
+        "type": "side info panel",
+        "appears_on_click": true,
+        "displays": [
+          "name",
+          "latitude",
+          "longitude",
+          "description",
+          "status (when applicable)",
+          "role (when applicable)"
+        ]
+      },
+      "search": {
+        "enabled": true,
+        "search_by": ["name"],
+        "behavior": "zoom to result when selected"
+      }
+    },
+
+    "6_tech_stack": {
+      "frontend": {
+        "framework": "React",
+        "3d_library": "CesiumJS + Resium",
+        "modules": [
+          "Cesium Viewer",
+          "Entities",
+          "Entity clustering",
+          "Camera control",
+          "React state management"
+        ]
+      },
+      "backend": {
+        "mvp": "none, JSON static data only",
+        "future_ready": true,
+        "future_plan": "Supabase or Firebase for real-time updates"
+      },
+      "hosting": "Vercel"
+    },
+
+    "7_files_to_create": [
+      "/src/App.jsx",
+      "/src/components/Globe.jsx",
+      "/src/components/InfoPanel.jsx",
+      "/src/components/SearchBar.jsx",
+      "/src/data/locations.json",
+      "/src/data/people.json",
+      "/src/styles/app.css"
+    ],
+
+    "8_data_examples": {
+      "locations.json": [
+        {
+          "id": "loc1",
+          "name": "London",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "type": "city",
+          "description": "Capital of the UK"
+        }
+      ],
+      "people.json": [
+        {
+          "id": "person_001",
+          "name": "John Doe",
+          "lat": 34.0522,
+          "lng": -118.2437,
+          "status": "active",
+          "role": "engineer",
+          "metadata": {
+            "notes": "Example metadata"
+          }
+        }
+      ]
+    },
+
+    "9_expected_output": [
+      "Fully functioning Cesium-based 3D globe",
+      "Clickable static location markers",
+      "Clickable dynamic people markers",
+      "Working info panel",
+      "Search bar for locations or people",
+      "Marker clustering enabled",
+      "Entire app deployable on Vercel"
+    ]
+  },
+
+  "development_phases": [
+    "Phase 1: Install Cesium + React + Resium, setup viewer",
+    "Phase 2: Load and display static location markers",
+    "Phase 3: Implement clickable info panel",
+    "Phase 4: Load people markers with clustering",
+    "Phase 5: Add a search bar",
+    "Phase 6: Prepare for deployment (optimize Cesium build)"
+  ]
+}

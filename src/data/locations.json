@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ng1",
+    "name": "Abuja",
+    "lat": 9.072264,
+    "lng": 7.491302,
+    "type": "city",
+    "description": "Federal Capital Territory of Nigeria"  
+  },
+  {
+    "id": "ng2",
+    "name": "Lagos",
+    "lat": 6.4541,
+    "lng": 3.3947,
+    "type": "city",
+    "description": "Largest city and economic hub of Nigeria"  
+  },
+  {
+    "id": "ng3",
+    "name": "Kano",
+    "lat": 12.0000,
+    "lng": 8.5167,
+    "type": "city",
+    "description": "Major city in northern Nigeria"  
+  },
+  {
+    "id": "ng4",
+    "name": "Ibadan",
+    "lat": 7.376736,
+    "lng": 3.939786,
+    "type": "city",
+    "description": "Major city, Oyo State"  
+  },
+  {
+    "id": "ng5",
+    "name": "Port Harcourt",
+    "lat": 4.77742,
+    "lng": 7.0134,
+    "type": "city",
+    "description": "Major city in Rivers State, Niger Delta region"  
+  },
+  {
+    "id": "ng6",
+    "name": "Benin City",
+    "lat": 6.339185,
+    "lng": 5.617447,
+    "type": "city",
+    "description": "Capital of Edo State"  
+  },
+  {
+    "id": "ng7",
+    "name": "Umuahia",
+    "lat": 5.533,
+    "lng": 7.483,
+    "type": "city",
+    "description": "Capital of Abia State"  
+  },
+  {
+    "id": "ng8",
+    "name": "Awka",
+    "lat": 6.208,
+    "lng": 7.067,
+    "type": "city",
+    "description": "Capital of Anambra State"  
+  },
+  {
+    "id": "ng9",
+    "name": "Katsina",
+    "lat": 12.9855,
+    "lng": 7.6171,
+    "type": "city",
+    "description": "Capital of Katsina State"  
+  },
+  {
+    "id": "ng10",
+    "name": "Kaduna",
+    "lat": 10.520,
+    "lng": 7.440,
+    "type": "city",
+    "description": "Capital of Kaduna State"  
+  },
+  {
+    "id": "ng11",
+    "name": "Maiduguri",
+    "lat": 11.8333,
+    "lng": 13.1500,
+    "type": "city",
+    "description": "Capital of Borno State"  
+  },
+  {
+    "id": "ng12",
+    "name": "Ilorin",
+    "lat": 8.500,
+    "lng": 4.530,
+    "type": "city",
+    "description": "Capital of Kwara State"  
+  },
+  {
+    "id": "ng13",
+    "name": "Jos",
+    "lat": 9.92849,
+    "lng": 8.89212,
+    "type": "city",
+    "description": "Capital of Plateau State"  
+  },
+  {
+    "id": "ng14",
+    "name": "Asaba",
+    "lat": 6.199,
+    "lng": 6.757,
+    "type": "city",
+    "description": "Capital of Delta State"  
+  },
+  {
+    "id": "ng15",
+    "name": "Yenagoa",
+    "lat": 4.924,
+    "lng": 6.264,
+    "type": "city",
+    "description": "Capital of Bayelsa State"  
+  },
+  {
+    "id": "ng16",
+    "name": "Uyo",
+    "lat": 5.0510,
+    "lng": 7.9240,
+    "type": "city",
+    "description": "Capital of Akwa Ibom State"  
+  },
+  {
+    "id": "ng17",
+    "name": "Calabar",
+    "lat": 4.9517,
+    "lng": 8.3220,
+    "type": "city",
+    "description": "Capital of Cross River State"  
+  },
+  {
+    "id": "ng18",
+    "name": "Makurdi",
+    "lat": 7.733,
+    "lng": 8.533,
+    "type": "city",
+    "description": "Capital of Benue State"  
+  },
+  {
+    "id": "ng19",
+    "name": "Sokoto",
+    "lat": 13.0059,
+    "lng": 5.2433,
+    "type": "city",
+    "description": "Capital of Sokoto State"  
+  },
+  {
+    "id": "ng20",
+    "name": "Gusau",
+    "lat": 12.162,
+    "lng": 6.666,
+    "type": "city",
+    "description": "Capital of Zamfara State"  
+  },
+  {
+    "id": "ng21",
+    "name": "Dutse",
+    "lat": 11.750,
+    "lng": 9.350,
+    "type": "city",
+    "description": "Capital of Jigawa State"  
+  },
+  {
+    "id": "ng22",
+    "name": "Lafia",
+    "lat": 8.496,
+    "lng": 8.520,
+    "type": "city",
+    "description": "Capital of Nasarawa State"  
+  },
+  {
+    "id": "ng23",
+    "name": "Minna",
+    "lat": 9.617,
+    "lng": 6.557,
+    "type": "city",
+    "description": "Capital of Niger State"  
+  },
+  {
+    "id": "ng24",
+    "name": "Abeokuta",
+    "lat": 7.145,
+    "lng": 3.3277,
+    "type": "city",
+    "description": "Capital of Ogun State"  
+  },
+  {
+    "id": "ng25",
+    "name": "Akure",
+    "lat": 7.2508,
+    "lng": 5.2103,
+    "type": "city",
+    "description": "Capital of Ondo State"  
+  }
+]
